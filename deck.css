@@ -92,3 +92,8 @@ dialog p{margin:12px 0 0}
 .confession-details h3{font-size:24px;font-weight:600;margin:0 0 13px}
 .confession-details p{font-size:19px;line-height:1.36}
 .confession-details p+p{margin-top:11px}
+
+
+section[id="16"] .rows small {
+  font-size: 13px !important;
+}
